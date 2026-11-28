@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed9d2c6c949c4de789af35146c15a308, type: 3}
+  m_Name: Card_firewall_ghost
+  m_EditorClassIdentifier: 
+  cardId: firewall_ghost
+  displayName: "\u9632\u706B\u5899\u5E7D\u7075"
+  description: "\u5B88\u62A4\uFF1A\u654C\u65B9\u5FC5\u987B\u4F18\u5148\u653B\u51FB\u6B64\u751F\u7269\u3002"
+  cardType: 0
+  cost: 1
+  power: 0
+  health: 3
+  keywords:
+  - Guard
+  spellEffect: 0
+  spellTarget: 0
+  effectValue: 0
+  supportAttackBonus: 0
+  supportHealthBonus: 0
+  frenzyBonus: 0
+  deathrattleDraw: 0

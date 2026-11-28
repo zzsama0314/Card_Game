@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed9d2c6c949c4de789af35146c15a308, type: 3}
+  m_Name: Card_pulse_scan
+  m_EditorClassIdentifier: 
+  cardId: pulse_scan
+  displayName: "\u8109\u51B2\u626B\u63CF"
+  description: "\u6D88\u706D\u4E00\u8DEF\u6240\u6709\u529B\u91CF\u22642\u7684\u654C\u65B9\u751F\u7269\u3002"
+  cardType: 1
+  cost: 3
+  power: 0
+  health: 0
+  keywords:
+  - "\u76EE\u6807\u8DEF\u7EBF"
+  spellEffect: 3
+  spellTarget: 2
+  effectValue: 2
+  supportAttackBonus: 0
+  supportHealthBonus: 0
+  frenzyBonus: 0
+  deathrattleDraw: 0

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed9d2c6c949c4de789af35146c15a308, type: 3}
+  m_Name: Card_system_reset
+  m_EditorClassIdentifier: 
+  cardId: system_reset
+  displayName: "\u7CFB\u7EDF\u91CD\u7F6E"
+  description: "\u5C06\u4E00\u8DEF\u6240\u6709\u751F\u7269\u79FB\u56DE\u5176\u62E5\u6709\u8005\u624B\u724C\u3002"
+  cardType: 1
+  cost: 3
+  power: 0
+  health: 0
+  keywords:
+  - "\u76EE\u6807\u8DEF\u7EBF"
+  spellEffect: 4
+  spellTarget: 2
+  effectValue: 0
+  supportAttackBonus: 0
+  supportHealthBonus: 0
+  frenzyBonus: 0
+  deathrattleDraw: 0

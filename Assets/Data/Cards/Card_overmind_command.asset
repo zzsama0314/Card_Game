@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed9d2c6c949c4de789af35146c15a308, type: 3}
+  m_Name: Card_overmind_command
+  m_EditorClassIdentifier: 
+  cardId: overmind_command
+  displayName: "\u4E3B\u8111\u6307\u4EE4"
+  description: "\u5C06\u654C\u65B9\u529B\u91CF\u6700\u9AD8\u7684\u751F\u7269\u79FB\u56DE\u624B\u724C\u3002"
+  cardType: 1
+  cost: 5
+  power: 0
+  health: 0
+  keywords: []
+  spellEffect: 8
+  spellTarget: 0
+  effectValue: 0
+  supportAttackBonus: 0
+  supportHealthBonus: 0
+  frenzyBonus: 0
+  deathrattleDraw: 0

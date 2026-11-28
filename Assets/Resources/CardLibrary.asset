@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb165114b23485ea97f30cb82b0533f, type: 3}
+  m_Name: CardLibrary
+  m_EditorClassIdentifier: 
+  cards:
+  - {fileID: 11400000, guid: 12510997a9adff645800052e4a3a07b4, type: 2}
+  - {fileID: 11400000, guid: ff63d3c36278ac44f91a9d29526f307d, type: 2}
+  - {fileID: 11400000, guid: 5f69eb6d1e7840e4f89a296ae2251f6d, type: 2}
+  - {fileID: 11400000, guid: dcbea5eab7f84744ebf2be560cfaff49, type: 2}
+  - {fileID: 11400000, guid: 77fab32aaf09f4142a01ae6f01241e30, type: 2}
+  - {fileID: 11400000, guid: 00195c49e4ffdb64ca309700d028b0e4, type: 2}
+  - {fileID: 11400000, guid: 52c450334ed3bd54aae4c19124cf77b5, type: 2}
+  - {fileID: 11400000, guid: aec4f4ab0c41a604e999ae2685f0d4e0, type: 2}
+  - {fileID: 11400000, guid: 040f58d594819e340ac8e18adfe4b1f5, type: 2}
+  - {fileID: 11400000, guid: 8405c5c740db3ba4c88b084eeb7e6117, type: 2}
+  - {fileID: 11400000, guid: f5549c03e1eb4e5468309a8f8efbacbb, type: 2}
+  - {fileID: 11400000, guid: c4ed72a8841cd9445901836340bb173c, type: 2}
+  - {fileID: 11400000, guid: 06cac467526379544af4a2c3985d9f1e, type: 2}
+  - {fileID: 11400000, guid: a79b3fc8602c4a942beee4a9734e456e, type: 2}
+  - {fileID: 11400000, guid: fbbc3999422b5c64d9172387e744dde0, type: 2}
+  - {fileID: 11400000, guid: d03b1b25ccddac94a8ad73371ab107d3, type: 2}
+  - {fileID: 11400000, guid: 7e479f00b811bea44af2434c8a5bebb3, type: 2}
+  - {fileID: 11400000, guid: c12127473c4e76d4fb8474ba0108a6c8, type: 2}
+  - {fileID: 11400000, guid: 25b77a6dfd8c64d41a4ca5599333ad52, type: 2}
+  - {fileID: 11400000, guid: 13dd17db791b89a47986ecb9a99fb822, type: 2}
+  defaultDeck:
+  - cardId: infiltrator
+    copies: 3
+  - cardId: data_raider
+    copies: 3
+  - cardId: algorithm_apprentice
+    copies: 3
+  - cardId: vulnerability_scanner
+    copies: 3
+  - cardId: code_berserker
+    copies: 3
+  - cardId: network_sentinel
+    copies: 3
+  - cardId: siege_titan
+    copies: 3
+  - cardId: firewall_overseer
+    copies: 3
